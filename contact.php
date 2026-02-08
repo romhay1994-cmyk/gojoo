@@ -1,0 +1,19 @@
+<?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+
+    $name = htmlspecialchars($_POST["name"]);
+    $email = htmlspecialchars($_POST["email"]);
+    $message = htmlspecialchars($_POST["message"]);
+
+    if (!empty($name) && !empty($email) && !empty($message)) {
+        echo "<h2>Thank you, $name!</h2>";
+        echo "<p>Your message has been received.</p>";
+        echo "<a href='../index.html'>Go Back</a>";
+    } else {
+        echo "All fields are required!";
+    }
+
+} else {
+    echo "Invalid request!";
+}
+?>

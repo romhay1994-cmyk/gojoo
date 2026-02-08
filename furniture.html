@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ጎጆ Furniture</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Mulish:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <img src="f1.webp" alt="Company Logo" class="logo">
+  
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app" class="w-full min-h-full overflow-auto"><!-- Navigation -->
+   <nav class="fixed top-0 left-0 right-0 z-50 bg-opacity-95 backdrop-blur-md" style="background: var(--color-bg);">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+     <div class="flex items-center justify-between h-20"><!-- Logo --> <a href="#" class="font-display text-2xl font-bold tracking-wide" style="color: var(--color-text);"> ጎጆ<span style="color: var(--color-primary);">.</span> </a> <!-- Desktop Navigation -->
+      <div class="desktop-nav hidden md:flex items-center gap-10"><a href="#home" class="nav-link text-sm font-medium tracking-wider uppercase">Home</a> <a href="#products" class="nav-link text-sm font-medium tracking-wider uppercase">Products</a> <a href="#categories" class="nav-link text-sm font-medium tracking-wider uppercase">Categories</a> <a href="#about" class="nav-link text-sm font-medium tracking-wider uppercase">About</a> <a href="#contact" class="nav-link text-sm font-medium tracking-wider uppercase">Contact</a>
+      </div><!-- Cart & Menu -->
+      <div class="flex items-center gap-6"><button class="relative" aria-label="Shopping cart">
+        <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6h15l-1.5 9h-12L6 6z" /> <circle cx="9" cy="20" r="1" /> <circle cx="18" cy="20" r="1" /> <path d="M6 6L5 3H2" />
+        </svg><span class="absolute -top-2 -right-2 w-5 h-5 rounded-full text-xs flex items-center justify-center text-white" style="background: var(--color-primary);">3</span> </button>
+       <div class="hamburger" id="hamburger"><span></span> <span></span> <span></span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </nav><!-- Mobile Menu -->
+   <div class="mobile-menu" id="mobileMenu">
+    <div class="flex flex-col gap-8"><a href="#home" class="font-display text-3xl" onclick="closeMobileMenu()">Home</a> <a href="#products" class="font-display text-3xl" onclick="closeMobileMenu()">Products</a> <a href="#categories" class="font-display text-3xl" onclick="closeMobileMenu()">Categories</a> <a href="#about" class="font-display text-3xl" onclick="closeMobileMenu()">About</a> <a href="#contact" class="font-display text-3xl" onclick="closeMobileMenu()">Contact</a>
+    </div>
+   </div><!-- Hero Section -->
+   <section id="home" class="hero-section px-6 lg:px-8">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-circle hero-circle-1 animate-float"></div>
+    <div class="hero-circle hero-circle-2 animate-float delay-300"></div>
+    <div class="max-w-7xl mx-auto w-full">
+     <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="space-y-8 opacity-0 animate-slide-left">
+       <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full" style="background: var(--color-secondary); background-opacity: 0.2;"><span class="w-2 h-2 rounded-full" style="background: var(--color-primary);"></span> <span class="text-sm font-medium tracking-wide">New Collection 2024</span>
+       </div>
+       <h1 id="heroTitle" class="font-display text-5xl md:text-7xl font-bold leading-tight" style="color: var(--color-text);">Elevate Your<br>
+        Living Space</h1>
+       
+       <div class="flex flex-wrap gap-4 pt-4"><button class="btn-primary"> Explore Collection </button> <button class="btn-outline"> Watch Story </button>
+       </div>
+       <div class="flex items-center gap-12 pt-8">
+        <div>
+         <div class="font-display text-4xl font-bold" style="color: var(--color-primary);">
+          15K+
+         </div>
+         <div class="text-sm opacity-60 mt-1">
+          Happy Customers
+         </div>
+        </div>
+        <div class="w-px h-12" style="background: var(--color-secondary);"></div>
+        <div>
+         <div class="font-display text-4xl font-bold" style="color: var(--color-primary);">
+          200+
+         </div>
+         <div class="text-sm opacity-60 mt-1">
+          Unique Designs
+         </div>
+        </div>
+        <div class="w-px h-12" style="background: var(--color-secondary);"></div>
+        <div>
+         <div class="font-display text-4xl font-bold" style="color: var(--color-primary);">
+          50+
+         </div>
+         <div class="text-sm opacity-60 mt-1">
+          Expert Artisans
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="relative opacity-0 animate-slide-right delay-200">
+       <div class="relative z-10"><!-- Hero Furniture SVG -->
+        <svg viewbox="0 0 500 400" class="w-full max-w-lg mx-auto drop-shadow-2xl"><!-- Sofa base --> <rect x="50" y="200" width="400" height="120" rx="20" fill="#C9B99A" /> <rect x="60" y="210" width="380" height="100" rx="15" fill="#D4CCC0" /> <!-- Sofa cushions --> <rect x="70" y="180" width="110" height="80" rx="15" fill="#8B7355" /> <rect x="195" y="180" width="110" height="80" rx="15" fill="#8B7355" /> <rect x="320" y="180" width="110" height="80" rx="15" fill="#8B7355" /> <!-- Back cushions --> <ellipse cx="125" cy="150" rx="50" ry="40" fill="#A69070" /> <ellipse cx="250" cy="150" rx="50" ry="40" fill="#A69070" /> <ellipse cx="375" cy="150" rx="50" ry="40" fill="#A69070" /> <!-- Armrests --> <rect x="30" y="180" width="40" height="100" rx="10" fill="#8B7355" /> <rect x="430" y="180" width="40" height="100" rx="10" fill="#8B7355" /> <!-- Legs --> <rect x="80" y="310" width="15" height="30" rx="3" fill="#2C2C2C" /> <rect x="405" y="310" width="15" height="30" rx="3" fill="#2C2C2C" /> <!-- Side table --> <circle cx="480" cy="280" r="40" fill="#2C2C2C" /> <ellipse cx="480" cy="270" rx="35" ry="8" fill="#3D3D3D" /> <!-- Plant --> <rect x="465" y="230" width="30" height="35" rx="5" fill="#C9B99A" /> <ellipse cx="480" cy="210" rx="25" ry="30" fill="#6B8E6B" /> <ellipse cx="470" cy="200" rx="15" ry="20" fill="#7DA07D" /> <ellipse cx="490" cy="195" rx="12" ry="18" fill="#5C7A5C" /> <!-- Floor lamp --> <rect x="10" y="100" width="8" height="200" fill="#2C2C2C" /> <ellipse cx="14" cy="80" rx="30" ry="25" fill="#F5F1EB" /> <ellipse cx="14" cy="75" rx="25" ry="20" fill="#E8E2D9" />
+        </svg>
+       </div><!-- Decorative elements -->
+       <div class="absolute -top-10 -right-10 w-32 h-32 rounded-full" style="background: var(--color-secondary); opacity: 0.2;"></div>
+       <div class="absolute -bottom-5 -left-5 w-20 h-20 rounded-full" style="background: var(--color-primary); opacity: 0.2;"></div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Features Section -->
+   <section class="py-24 px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+     <div class="grid md:grid-cols-4 gap-6">
+      <div class="feature-card reveal">
+       <div class="feature-icon">
+        <svg width="32" height="32" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7L12 3L4 7M20 7L12 11M20 7V17L12 21M12 11L4 7M12 11V21M4 7V17L12 21" />
+        </svg>
+       </div>
+      
+   </section><!-- Products Section -->
+   
+          <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M6 6h15l-1.5 9h-12L6 6z" /> <path d="M6 6L5 3H2" />
+          </svg></button>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="text-center mt-16 reveal"><button class="btn-outline"> View All Products </button>
+     </div>
+    </div>
+   </section><!-- Categories Section -->
+   <section id="categories" class="py-24 px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+     <div class="text-center mb-16 reveal"><span class="text-sm font-medium tracking-widest uppercase" style="color: var(--color-primary);">Browse By Room</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-4">Shop Categories</h2>
+     </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="category-card reveal">
+       <div class="category-bg"></div>
+       <div class="category-overlay"></div>
+       <div class="category-content">
+        <h3 class="font-display text-2xl font-semibold mb-2">Living Room</h3>
+        <p class="text-sm opacity-70">85 Products</p>
+       </div>
+      </div>
+      <div class="category-card reveal delay-100">
+       <div class="category-bg" style="background: linear-gradient(145deg, #A69070 0%, #8B7355 100%);"></div>
+       <div class="category-overlay"></div>
+       <div class="category-content">
+        <h3 class="font-display text-2xl font-semibold mb-2">Bedroom</h3>
+        <p class="text-sm opacity-70">62 Products</p>
+       </div>
+      </div>
+      <div class="category-card reveal delay-200">
+       <div class="category-bg" style="background: linear-gradient(145deg, #E8E2D9 0%, #C9B99A 100%);"></div>
+       <div class="category-overlay"></div>
+       <div class="category-content">
+        <h3 class="font-display text-2xl font-semibold mb-2">Dining</h3>
+        <p class="text-sm opacity-70">43 Products</p>
+       </div>
+      </div>
+      <div class="category-card reveal delay-300">
+       <div class="category-bg" style="background: linear-gradient(145deg, #3D3D3D 0%, #2C2C2C 100%);"></div>
+       <div class="category-overlay"></div>
+       <div class="category-content">
+        <h3 class="font-display text-2xl font-semibold mb-2">Office</h3>
+        <p class="text-sm opacity-70">38 Products</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   
+   </section><!-- Testimonial Section -->
+   <section class="py-24 px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+     <div class="testimonial-card reveal"><span class="quote-mark">"</span>
+      <div class="relative z-10">
+       <div class="flex items-center gap-1 mb-6"><span style="color: #F59E0B; font-size: 1.5rem;">★★★★★</span>
+       </div>
+       <p class="font-display text-2xl md:text-3xl leading-relaxed mb-8" style="color: var(--color-text);">ጥራት እና ለዝርዝር ነገሮች ያለው ትኩረት እጅግ በጣም ጥሩ ነው። የሳሎን ክፍላችን በጎጆ ስብስብ ሙሉ በሙሉ ተለውጧል። እያንዳንዱ ክፍል የጥበብ ስራ ይመስላል።</p>
+       <div class="flex items-center gap-4">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center font-display text-xl font-bold text-white" style="background: var(--color-primary);">
+         SK
+        </div>
+        <div>
+         <div class="font-semibold">
+          Sarah Kingston
+         </div>
+         <div class="text-sm opacity-60">
+          Interior Designer, New York
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Newsletter Section -->
+   <section id="contact" class="py-24 px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+     <div class="newsletter-section p-12 md:p-20">
+      <div class="newsletter-pattern"></div>
+      <div class="relative z-10 max-w-2xl">
+       <h2 class="font-display text-3xl md:text-4xl font-bold text-white mb-4">Stay Inspired</h2>
+       <p class="text-white opacity-70 mb-8">Subscribe to our newsletter for exclusive offers, design tips, and early access to new collections.</p>
+       <form class="flex flex-col sm:flex-row gap-4" onsubmit="handleNewsletterSubmit(event)"><label for="newsletter-email" class="sr-only">Email address</label> <input id="newsletter-email" type="email" placeholder="Enter your email address" class="newsletter-input flex-1" required> <button type="submit" class="btn-primary whitespace-nowrap" style="background: var(--color-secondary); color: var(--color-text);"> Subscribe </button>
+       </form>
+       <p class="text-white opacity-50 text-sm mt-4">By subscribing, you agree to our Privacy Policy. Unsubscribe anytime.</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="py-16 px-6 lg:px-8" style="background: var(--color-text);">
+    <div class="max-w-7xl mx-auto">
+     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+      <div><a href="#" class="font-display text-2xl font-bold text-white tracking-wide"> ጎጆ<span style="color: var(--color-secondary);">.</span> </a>
+       <p class="text-white opacity-60 mt-4 leading-relaxed">Crafting timeless furniture pieces that transform houses into homes since 1998.</p>
+       <div class="flex gap-4 mt-6"><a href="#" class="w-10 h-10 rounded-full border border-white border-opacity-20 flex items-center justify-center text-white opacity-60 hover:opacity-100 hover:border-opacity-100 transition-all" aria-label="Twitter">
+         <svg width="18" height="18" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+         </svg></a> <a href="#" class="w-10 h-10 rounded-full border border-white border-opacity-20 flex items-center justify-center text-white opacity-60 hover:opacity-100 hover:border-opacity-100 transition-all" aria-label="Instagram">
+         <svg width="18" height="18" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+         </svg></a> <a href="#" class="w-10 h-10 rounded-full border border-white border-opacity-20 flex items-center justify-center text-white opacity-60 hover:opacity-100 hover:border-opacity-100 transition-all" aria-label="LinkedIn">
+         <svg width="18" height="18" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+         </svg></a>
+       </div>
+      </div>
+      <div>
+       <h4 class="font-display text-lg font-semibold text-white mb-6">Quick Links</h4>
+       <ul class="space-y-4">
+        <li><a href="#" class="footer-link">New Arrivals</a></li>
+        <li><a href="#" class="footer-link">Best Sellers</a></li>
+        <li><a href="#" class="footer-link">Sale Items</a></li>
+        <li><a href="#" class="footer-link">Gift Cards</a></li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-display text-lg font-semibold text-white mb-6">Customer Care</h4>
+       <ul class="space-y-4">
+        <li><a href="#" class="footer-link">Contact Us</a></li>
+        <li><a href="#" class="footer-link">Shipping Info</a></li>
+        <li><a href="#" class="footer-link">Returns &amp; Exchanges</a></li>
+        <li><a href="#" class="footer-link">FAQ</a></li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-display text-lg font-semibold text-white mb-6">Contact</h4>
+       <ul class="space-y-4 text-white opacity-60">
+        <li class="flex items-start gap-3">
+         <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="flex-shrink-0 mt-1"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /> <circle cx="12" cy="10" r="3" />
+         </svg><span>123 Design Street<br>
+          New York, NY 10001</span></li>
+        <li class="flex items-center gap-3">
+         <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+         </svg><span>+1 (555) 123-4567</span></li>
+        <li class="flex items-center gap-3">
+         <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /> <path d="M22 6l-10 7L2 6" />
+         </svg><span>hello@gidjofurniture.com</span></li>
+       </ul>
+      </div>
+     </div>
+     <div class="border-t border-white border-opacity-10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-white opacity-50 text-sm">© 2024 ጎጆ Furniture. All rights reserved.</p>
+      <div class="flex gap-6"><a href="#" class="footer-link text-sm">Privacy Policy</a> <a href="#" class="footer-link text-sm">Terms of Service</a> <a href="#" class="footer-link text-sm">Cookie Policy</a>
+      </div>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    // Default configuration
+    const defaultConfig = {
+      hero_title: 'Elevate Your<br>Living Space',
+      hero_subtitle: 'Discover handcrafted furniture pieces that blend timeless elegance with modern comfort. Transform your home into a sanctuary.',
+      about_title: 'Crafting Timeless Pieces Since 1998',
+      background_color: '#F5F1EB',
+      surface_color: '#FFFFFF',
+      text_color: '#2C2C2C',
+      primary_color: '#8B7355',
+      secondary_color: '#C9B99A'
+    };
+
+    let config = { ...defaultConfig };
+
+    // Mobile menu functionality
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('active');
+    }
+
+    // Newsletter form handler
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      const input = e.target.querySelector('input');
+      const email = input.value;
+      
+      // Show success message
+      const button = e.target.querySelector('button');
+      const originalText = button.textContent;
+      button.textContent = 'Subscribed! ✓';
+      button.style.background = '#22C55E';
+      
+      setTimeout(() => {
+        button.textContent = originalText;
+        button.style.background = '';
+        input.value = '';
+      }, 3000);
+    }
+
+    // Intersection Observer for reveal animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => {
+      observer.observe(el);
+    });
+
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Config change handler
+    async function onConfigChange(newConfig) {
+      // Update hero title
+      const heroTitle = document.getElementById('heroTitle');
+      if (heroTitle) {
+        heroTitle.innerHTML = newConfig.hero_title || defaultConfig.hero_title;
+      }
+
+      // Update hero subtitle
+      const heroSubtitle = document.getElementById('heroSubtitle');
+      if (heroSubtitle) {
+        heroSubtitle.textContent = newConfig.hero_subtitle || defaultConfig.hero_subtitle;
+      }
+
+      // Update about title
+      const aboutTitle = document.getElementById('aboutTitle');
+      if (aboutTitle) {
+        aboutTitle.textContent = newConfig.about_title || defaultConfig.about_title;
+      }
+
+      // Update colors
+      const root = document.documentElement;
+      root.style.setProperty('--color-bg', newConfig.background_color || defaultConfig.background_color);
+      root.style.setProperty('--color-surface', newConfig.surface_color || defaultConfig.surface_color);
+      root.style.setProperty('--color-text', newConfig.text_color || defaultConfig.text_color);
+      root.style.setProperty('--color-primary', newConfig.primary_color || defaultConfig.primary_color);
+      root.style.setProperty('--color-secondary', newConfig.secondary_color || defaultConfig.secondary_color);
+    }
+
+    // Map to capabilities for color editing
+    function mapToCapabilities(cfg) {
+      return {
+        recolorables: [
+          {
+            get: () => cfg.background_color || defaultConfig.background_color,
+            set: (value) => {
+              cfg.background_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ background_color: value });
+            }
+          },
+          {
+            get: () => cfg.surface_color || defaultConfig.surface_color,
+            set: (value) => {
+              cfg.surface_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ surface_color: value });
+            }
+          },
+          {
+            get: () => cfg.text_color || defaultConfig.text_color,
+            set: (value) => {
+              cfg.text_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ text_color: value });
+            }
+          },
+          {
+            get: () => cfg.primary_color || defaultConfig.primary_color,
+            set: (value) => {
+              cfg.primary_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ primary_color: value });
+            }
+          },
+          {
+            get: () => cfg.secondary_color || defaultConfig.secondary_color,
+            set: (value) => {
+              cfg.secondary_color = value;
+              if (window.elementSdk) window.elementSdk.setConfig({ secondary_color: value });
+            }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+
+    // Map to edit panel values
+    function mapToEditPanelValues(cfg) {
+      return new Map([
+        ['hero_title', cfg.hero_title || defaultConfig.hero_title],
+        ['hero_subtitle', cfg.hero_subtitle || defaultConfig.hero_subtitle],
+        ['about_title', cfg.about_title || defaultConfig.about_title]
+      ]);
+    }
+
+    // Initialize Element SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+      config = window.elementSdk.config || config;
+    }
+
+    // Initial render
+    onConfigChange(config);
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c4f7c2e73b55457',t:'MTc2OTU5Mjc3My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

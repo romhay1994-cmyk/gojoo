@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <<script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=Mulish:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    .social-icons a {
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 40px;
+      color: #333; /* default color */
+      transition: color 0.3s ease;
+    }
+
+    /* Hover colors */
+    .social-icons a.facebook:hover {
+      color: #1877F2; /* Facebook blue */
+    }
+    .social-icons a.instagram:hover {
+      color: #E4405F; /* Instagram pink */
+    }
+    .social-icons a.telegram:hover {
+      color: #0088cc; /* Telegram blue */
+    }
+
+.container{
+    width: 85%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* CARDS */
+.card{
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+/* TITLES */
+h2{
+    color: #1f2937;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 8px;
+}
+
+/* FORM */
+input, textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus{
+    outline: none;
+    border-color: #1f2937;
+}
+
+/* BUTTON */
+button{
+    background: linear-gradient(90deg, #1f2937, #374151);
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: linear-gradient(90deg, #374151, #1f2937);
+    transform: scale(1.02);
+}
+
+/* SOCIAL MEDIA */
+.social a{
+    display: block;
+    margin: 8px 0;
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social a:hover{
+    color: #2563eb;
+}
+
+/* MAP SECTION */
+.map{
+    width: 85%;
+    margin: 20px auto 40px;
+}
+
+iframe{
+    width: 100%;
+    height: 320px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+@media(max-width: 900px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+  </style>
+  
+
+</head>
+<body>
+    
+<!-- HEADER / NAVIGATION -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-opacity-95 backdrop-blur-md" style="background: var(--color-bg);">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+
+      <!-- Logo -->
+      <a href="#" class="font-display text-2xl font-bold tracking-wide" style="color: var(--color-text);">
+        ጎጆ
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="desktop-nav hidden md:flex items-center gap-10">
+        <a href="index.html" class="nav-link text-sm font-medium tracking-wider uppercase">Home</a>
+        <a href="products.html" class="nav-link text-sm font-medium tracking-wider uppercase">Products</a>
+        <a href="categories.html" class="nav-link text-sm font-medium tracking-wider uppercase">Categories</a>
+        <a href="about.html" class="nav-link text-sm font-medium tracking-wider uppercase">About</a>
+        <a href="contact.html" class="nav-link text-sm font-medium tracking-wider uppercase">Contact</a>
+      </div>
+
+      <!-- Cart & Menu -->
+      <div class="flex items-center gap-6">
+        <button class="relative" aria-label="Shopping cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 6h15l-1.5 9h-12L6 6z" />
+            <circle cx="9" cy="20" r="1" />
+            <circle cx="18" cy="20" r="1" />
+            <path d="M6 6L5 3H2" />
+          </svg>
+          <span class="absolute -top-2 -right-2 w-5 h-5 rounded-full text-xs flex items-center justify-center text-white"
+            style="background: var(--color-primary);">3</span>
+        </button>
+
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+
+<div class="contact-section"> 
+    <h1>Contact Us</h1> 
+    <p>Address: Mekelle, Ethiopia</p> 
+    <p>Phone: +251-984-907-059</p> <!-- Map Embed --> 
+    <div class="map">
+<h2 style="text-align:center;">Find Us in Mekelle</h2>
+<iframe src="https://www.google.com/maps?q=Mekelle&output=embed"></iframe>
+    </div>
+    </div> 
+
+
+
+<div class="container">
+
+<!-- Contact Info -->
+<div class="card">
+    <h2>📍 Contact Information</h2>
+    <p><strong>Business Name:</strong> ጎጆ ፈርኒቸር</p>
+    <p><strong>Address:</strong> Mekelle, Ethiopia</p>
+    <p><strong>Phone:</strong> +251 984 907 059</p>
+    <p><strong>Email:</strong> ritayaye@gmail.com</p>
+    <p><strong>Working Hours:</strong> 24/7</p>
+
+    <h3>🌐 Follow Us</h3>
+    <div class="social">
+        <a href="#">📘 Facebook: ጎጆ ፈርኒቸር</a>
+        <a href="#">📷 Instagram: @gojo_furniture</a>
+        <a href="#">📩 Telegram: t.me/gojo_furniture</a>
+    </div>
+</div>
+
+<!-- Contact Form -->
+<div class="card">
+    <h2>✉️ Send Us a Message</h2>
+    <form>
+        <input type="text" placeholder="Your Full Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Your Phone Number">
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+</div>
+
+
+
+
+
+
+<!-- FOOTER -->
+<footer class="py-16 px-6 lg:px-8" style="background: var(--color-text);">
+  <div class="max-w-7xl mx-auto">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+
+      <!-- Logo & Description -->
+      <div>
+        <a href="#" class="font-display text-2xl font-bold text-white tracking-wide">
+          LUXE<span style="color: var(--color-secondary);">.</span>
+        </a>
+        <p class="text-white opacity-60 mt-4 leading-relaxed">
+          Crafting timeless furniture pieces that transform houses into homes since 1998.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="font-display text-lg font-semibold text-white mb-6">Quick Links</h4>
+        <ul class="space-y-4">
+          <li><a href="#" class="footer-link">New Arrivals</a></li>
+          <li><a href="#" class="footer-link">Best Sellers</a></li>
+          <li><a href="#" class="footer-link">Sale Items</a></li>
+          <li><a href="#" class="footer-link">Gift Cards</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Care -->
+      <div>
+        <h4 class="font-display text-lg font-semibold text-white mb-6">Customer Care</h4>
+        <ul class="space-y-4">
+          <li><a href="#" class="footer-link">Contact Us</a></li>
+          <li><a href="#" class="footer-link">Shipping Info</a></li>
+          <li><a href="#" class="footer-link">Returns & Exchanges</a></li>
+          <li><a href="#" class="footer-link">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-display text-lg font-semibold text-white mb-6">Contact</h4>
+        <ul class="space-y-4 text-white opacity-60">
+          <li>123 Design Street, New York, NY 10001</li>
+          <li>+1 (555) 123-4567</li>
+          <li>hello@luxefurniture.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="border-t border-white border-opacity-10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-white opacity-50 text-sm">
+        © 2024 Luxe Furniture. All rights reserved.
+      </p>
+      <div class="flex gap-6">
+        <a href="#" class="footer-link text-sm">Privacy Policy</a>
+        <a href="#" class="footer-link text-sm">Terms of Service</a>
+        <a href="#" class="footer-link text-sm">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+</body>
+</html>
+
+
+
